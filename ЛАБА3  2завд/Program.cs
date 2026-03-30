@@ -121,6 +121,7 @@ class Program
             Console.WriteLine("Дані завантаженого клієнта:");
             Console.WriteLine(client3_fromFile.ToString());
         }
+        Console.WriteLine("gthtdshrf usjn[f;e");
 
     }
 }
